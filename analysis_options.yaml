@@ -1,0 +1,25 @@
+analyzer:
+  exclude:
+    - build/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_dynamic_calls: false
+    avoid_print: true
+    avoid_redundant_argument_values: true
+    cancel_subscriptions: true
+    close_sinks: true
+    comment_references: true
+    directives_ordering: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    prefer_single_quotes: true
+    public_member_api_docs: true
+    sort_constructors_first: true
+    unawaited_futures: true
+    unnecessary_await_in_return: true
+    use_super_parameters: true

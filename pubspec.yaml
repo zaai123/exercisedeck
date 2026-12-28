@@ -1,0 +1,48 @@
+name: exercisedeck
+description: >-
+  Official Flutter SDK and widgets for the ExerciseDeck API: 1,000+ illustrated
+  HD exercise animations, male/female variants, 6 languages, and workout plans.
+version: 1.0.0
+homepage: https://exercisedeck.com
+repository: https://github.com/exercisedeck/exercisedeck_flutter
+issue_tracker: https://github.com/exercisedeck/exercisedeck_flutter/issues
+documentation: https://api.exercisedeck.com/docs
+
+topics:
+  - fitness
+  - workout
+  - exercise
+  - animation
+  - api
+
+screenshots:
+  - description: 'ExerciseCard and ExerciseAnimationPlayer with Male/Female toggle, brand logo overlay, and multi-language badges.'
+    path: doc/assets/exercise_cards_showcase.png
+  - description: 'WorkoutPlanBuilderView onboarding form and personalized multi-day workout plan schedule.'
+    path: doc/assets/workout_plan_builder.png
+  - description: 'Looping 2D illustrated Female Classic Push-Up animation from ExerciseDeck.'
+    path: doc/assets/female_classic_push_up.webp
+  - description: 'Looping 2D illustrated Male Dumbbell Squat animation from ExerciseDeck.'
+    path: doc/assets/male_dumbbell_squat.webp
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

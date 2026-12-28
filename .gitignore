@@ -1,0 +1,14 @@
+.dart_tool/
+.packages
+build/
+coverage/
+doc/api/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+pubspec.lock
+example/build/
+example/.dart_tool/
+example/.flutter-plugins
+example/.flutter-plugins-dependencies
