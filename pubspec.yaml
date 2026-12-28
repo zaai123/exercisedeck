@@ -2,7 +2,7 @@ name: exercisedeck
 description: >-
   Official Flutter SDK and widgets for the ExerciseDeck API: 1,000+ illustrated
   HD exercise animations, male/female variants, 6 languages, and workout plans.
-version: 1.0.0
+version: 1.0.1
 homepage: https://exercisedeck.com
 repository: https://github.com/zaai123/exercisedeck
 issue_tracker: https://github.com/zaai123/exercisedeck/issues

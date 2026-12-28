@@ -26,22 +26,22 @@ Every exercise in ExerciseDeck includes matching illustrated **Female & Male** l
 
 | Female Variant | Male Variant |
 | :---: | :---: |
-| ![Female Classic Push-Up Animation](doc/assets/female_classic_push_up.webp) | ![Male Classic Push-Up Animation](doc/assets/male_classic_push_up.webp) |
+| ![Female Classic Push-Up Animation](https://raw.githubusercontent.com/zaai123/exercisedeck/main/doc/assets/female_classic_push_up.webp) | ![Male Classic Push-Up Animation](https://raw.githubusercontent.com/zaai123/exercisedeck/main/doc/assets/male_classic_push_up.webp) |
 | **Classic Push-Up** — Female | **Classic Push-Up** — Male |
-| ![Female Dumbbell Squat Animation](doc/assets/female_dumbbell_squat.webp) | ![Male Dumbbell Squat Animation](doc/assets/male_dumbbell_squat.webp) |
+| ![Female Dumbbell Squat Animation](https://raw.githubusercontent.com/zaai123/exercisedeck/main/doc/assets/female_dumbbell_squat.webp) | ![Male Dumbbell Squat Animation](https://raw.githubusercontent.com/zaai123/exercisedeck/main/doc/assets/male_dumbbell_squat.webp) |
 | **Dumbbell Squat** — Female | **Dumbbell Squat** — Male |
 
 ### `ExerciseCard` & `ExerciseAnimationPlayer`
 
 Built-in Male/Female character toggle, Play/Pause + Start/End frame inspection, optional brand logo overlay, and 6-language localized coaching metadata (English & Spanish shown below):
 
-![ExerciseCard and ExerciseAnimationPlayer Showcase](doc/assets/exercise_cards_showcase.png)
+![ExerciseCard and ExerciseAnimationPlayer Showcase](https://raw.githubusercontent.com/zaai123/exercisedeck/main/doc/assets/exercise_cards_showcase.png)
 
 ### `WorkoutPlanBuilderView` (`POST /v1/plans/recommend`)
 
 Drop-in onboarding form that generates hydrated multi-day workout splits with sets, reps, rest timers, RPE, tempo, weekly muscle volume, and tier-locked day previews:
 
-![WorkoutPlanBuilderView Onboarding and Generated Schedule](doc/assets/workout_plan_builder.png)
+![WorkoutPlanBuilderView Onboarding and Generated Schedule](https://raw.githubusercontent.com/zaai123/exercisedeck/main/doc/assets/workout_plan_builder.png)
 
 ---
 
