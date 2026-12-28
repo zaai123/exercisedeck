@@ -231,6 +231,7 @@ Prototype for free right away, then upgrade to clean unwatermarked 720p HD loops
 
 - 🌐 **Sign up & get your instant API key**: [https://exercisedeck.com](https://exercisedeck.com)
 - 📚 **Interactive API Docs & Live Playground**: [https://api.exercisedeck.com/docs](https://api.exercisedeck.com/docs)
+- 💻 **GitHub Repository & Issues**: [https://github.com/zaai123/exercisedeck](https://github.com/zaai123/exercisedeck)
 
 ---
 
