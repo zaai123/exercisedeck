@@ -12,6 +12,7 @@ Ship a polished workout experience in minutes instead of spending months commiss
 - **6 Built-In Languages** — Native server-side localization for English (`en`), Spanish (`es`), French (`fr`), German (`de`), Portuguese (`pt`), and Italian (`it`).
 - **Personalized Workout Plan Engine** — 18 curated programs plus `POST /v1/plans/recommend` to turn user onboarding answers (goal, level, equipment, days/week, injuries) into hydrated multi-day workout schedules.
 - **Ready-to-Use Flutter Widgets** — Drop in `ExerciseAnimationPlayer`, `ExerciseCard`, and `WorkoutPlanBuilderView` with Male/Female switching, Start/End frame inspection, automatic media fallbacks, and brand logo overlay support.
+- **Official AI Agent MCP Server (`exercisedeck-mcp`)** — Connect Cursor, Claude Desktop, Antigravity, Windsurf, or VS Code directly to live ExerciseDeck tools and docs via `npx -y exercisedeck-mcp`.
 - **100% Pure Flutter (All 6 Platforms)** — Zero native plugin headaches. Works out of the box on Android, iOS, Web, macOS, Windows, and Linux.
 
 👉 **[Get your Free API Key in 30 seconds at exercisedeck.com](https://exercisedeck.com)** (no credit card required).
@@ -55,7 +56,7 @@ Or add it directly to `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  exercisedeck: ^1.0.0
+  exercisedeck: ^1.0.2
 ```
 
 ---
@@ -218,6 +219,60 @@ try {
 
 ---
 
+## Connect AI Coding Agents via MCP Server (`exercisedeck-mcp`)
+
+Building your Flutter fitness app with **Cursor, Claude Desktop, Antigravity, Windsurf, or VS Code Copilot**? Connect your AI agent directly to the official [**ExerciseDeck MCP Server (`exercisedeck-mcp`)**](https://www.npmjs.com/package/exercisedeck-mcp) so your agent can search exercises, inspect exact muscle/equipment slugs, test personalized workout plans, and generate Flutter integration code with live data.
+
+> **Keyless preview included:** `list_workout_plans`, `recommend_workout_plan` (Day-1 preview), `get_catalog_filters`, and `get_integration_snippet` work immediately without an API key. Add a free API key from [exercisedeck.com/dashboard](https://exercisedeck.com/dashboard?tab=register) to unlock full search, exercise details, and batch lookups.
+
+### MCP Configuration (Cursor, Claude Desktop, Antigravity, Windsurf & VS Code)
+
+Add the following entry to your agent's MCP config file:
+
+- **Cursor:** `~/.cursor/mcp.json` or `.cursor/mcp.json`
+- **Claude Desktop:** `claude_desktop_config.json`
+- **Antigravity / Windsurf / VS Code:** Your workspace or global MCP servers JSON
+
+```json
+{
+  "mcpServers": {
+    "exercisedeck": {
+      "command": "npx",
+      "args": ["-y", "exercisedeck-mcp"],
+      "env": {
+        "EXERCISEDECK_API_KEY": "ed_live_your_api_key_here"
+      }
+    }
+  }
+}
+```
+
+### Available MCP Tools
+
+| Tool | Description | Auth Required |
+| :--- | :--- | :--- |
+| `search_exercises` | Filter exercises by `q`, `muscle`, `equipment`, `difficulty`, `category`, `force`, `mechanic`, `lang`, `gender` | API Key |
+| `get_exercise` | Fetch complete technique steps, mistakes, tips, safety notes, and signed Male/Female media URLs by ID or slug | API Key |
+| `batch_get_exercises` | Hydrate up to 25 saved exercises in one call with fresh signed media URLs | API Key |
+| `list_workout_plans` | Browse & filter 18 curated multilingual workout plan blueprints | Keyless preview or API Key |
+| `recommend_workout_plan` | Generate a `<15 ms` deterministic multi-day workout plan with automatic equipment swaps & weekly volume totals | Keyless Day-1 preview or API Key |
+| `get_catalog_filters` | Return all valid 17 muscle groups, equipment slugs, categories, 6 languages, and plan goals | Keyless |
+| `get_integration_snippet` | Generate production-ready Flutter, React Native, Next.js, SwiftUI, or Python code wired to ExerciseDeck | Keyless |
+
+### MCP Resources & Machine-Readable Docs
+
+- `exercisedeck://docs/llms-full` — Live full developer reference ([https://exercisedeck.com/llms-full.txt](https://exercisedeck.com/llms-full.txt))
+- `exercisedeck://docs/openapi` — Live OpenAPI 3.1 schema ([https://api.exercisedeck.com/openapi.json](https://api.exercisedeck.com/openapi.json))
+- **MCP Server Card:** [https://exercisedeck.com/.well-known/mcp/server-card.json](https://exercisedeck.com/.well-known/mcp/server-card.json)
+
+### Example Prompts to Try in Your Agent
+
+- *"Use ExerciseDeck MCP to fetch all valid muscle and equipment slugs, then build a Flutter filter bar wired to `ExerciseDeckClient.listExercises`."*
+- *"Generate a 4-day home dumbbell hypertrophy workout plan in Spanish using `recommend_workout_plan` and display it with `WorkoutPlanBuilderView`."*
+- *"Search ExerciseDeck for beginner glute exercises using bodyweight or bands and scaffold a Flutter workout detail screen using `ExerciseAnimationPlayer`."*
+
+---
+
 ## ExerciseDeck Plans — Start Free, Scale to Production
 
 Prototype for free right away, then upgrade to clean unwatermarked 720p HD loops, multi-day workout plan hydration, and offline caching as your Flutter app grows:
@@ -231,7 +286,8 @@ Prototype for free right away, then upgrade to clean unwatermarked 720p HD loops
 
 - 🌐 **Sign up & get your instant API key**: [https://exercisedeck.com](https://exercisedeck.com)
 - 📚 **Interactive API Docs & Live Playground**: [https://api.exercisedeck.com/docs](https://api.exercisedeck.com/docs)
-- 💻 **GitHub Repository & Issues**: [https://github.com/zaai123/exercisedeck](https://github.com/zaai123/exercisedeck)
+- 🤖 **Official MCP Server (npm)**: [https://www.npmjs.com/package/exercisedeck-mcp](https://www.npmjs.com/package/exercisedeck-mcp) ([GitHub](https://github.com/zaai123/exercisedeck-mcp))
+- 💻 **Flutter SDK Repository & Issues**: [https://github.com/zaai123/exercisedeck](https://github.com/zaai123/exercisedeck)
 
 ---
 
